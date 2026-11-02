@@ -7,10 +7,10 @@ export default function Footer() {
     <footer className="site-footer" role="contentinfo">
       <div className="container-lg site-footer__inner">
         <div className="site-footer__brand-col">
-          <a href="#top" className="site-footer__logo-link" aria-label="SignalsForge AI — top">
+          <a href="#top" className="site-footer__logo-link" aria-label={`${SITE_CONFIG.name} — top`}>
             <img
               src="/logo-brand.png"
-              alt="SignalsForge AI logo"
+              alt={`${SITE_CONFIG.name} logo`}
               width={26}
               height={24}
               className="site-footer__logo-img"

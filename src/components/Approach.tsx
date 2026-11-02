@@ -3,7 +3,7 @@ const steps = [
     id: "gather-evidence",
     number: "01",
     title: "We gather the evidence",
-    body: "SignalsForge pulls in traces, logs, tool results, and expected outcomes — everything relevant to the failure — so engineers don't have to hunt across systems manually.",
+    body: "Achal AI pulls in traces, logs, tool results, and expected outcomes — everything relevant to the failure — so engineers don't have to hunt across systems manually.",
   },
   {
     id: "investigate-failure",
@@ -28,7 +28,7 @@ export default function Approach() {
           From failure signal to root cause — in one workflow.
         </h2>
         <p className="section-intro">
-          SignalsForge AI handles the investigation so your engineers can focus on the fix.
+          Achal AI handles the investigation so your engineers can focus on the fix.
           Here&rsquo;s how we go from a production failure to a resolved, tested outcome.
         </p>
 

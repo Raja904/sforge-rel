@@ -10,10 +10,10 @@ export default function Header() {
     <header className="site-header" role="banner">
       <div className="container-lg site-header__inner">
         {/* Wordmark with brand logo */}
-        <a href="#top" className="site-header__logo" aria-label="SignalsForge AI — home">
+        <a href="#top" className="site-header__logo" aria-label={`${SITE_CONFIG.name} — home`}>
           <img
             src="/logo-brand.png"
-            alt="SignalsForge AI logo"
+            alt={`${SITE_CONFIG.name} logo`}
             width={28}
             height={26}
             className="site-header__logo-img"

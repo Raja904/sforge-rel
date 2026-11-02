@@ -2,13 +2,13 @@ export default function About() {
   return (
     <section className="section-about" id="about" aria-labelledby="about-heading">
       <div className="container-lg">
-        <p className="section-eyebrow">About SignalsForge AI</p>
+        <p className="section-eyebrow">About Achal AI</p>
         <h2 className="section-heading" id="about-heading">
           Engineering reliable AI agents for teams operating in production.
         </h2>
         <div className="about-content">
           <p className="about-lead">
-            SignalsForge AI focuses on one critical problem: making production AI agent failures
+            Achal AI focuses on one critical problem: making production AI agent failures
             faster to diagnose and impossible to repeat silently.
           </p>
           <p className="about-text">

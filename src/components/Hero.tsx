@@ -16,7 +16,7 @@ export default function Hero() {
 
         <p className="hero__subtext">
           Production AI agents fail across complex chains of LLMs, tools, APIs, and retrieval
-          systems. SignalsForge AI connects the evidence — traces, logs, and tool call
+          systems. {SITE_CONFIG.name} connects the evidence — traces, logs, and tool call
           outputs — so your team gets a clear diagnosis, not a debugging marathon.
         </p>
 

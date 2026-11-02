@@ -11,7 +11,7 @@ export default function Contact() {
         <p className="section-intro">
           If your team is dealing with agent failures that are hard to diagnose, slow to
           investigate, or keep coming back — we&rsquo;d like to understand your setup and
-          show you how SignalsForge AI can help.
+          show you how {SITE_CONFIG.name} can help.
         </p>
 
         <div className="contact-cta-wrapper">
