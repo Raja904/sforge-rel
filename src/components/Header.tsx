@@ -17,7 +17,6 @@ export default function Header() {
             alt={`${SITE_CONFIG.name} logo`}
             className="site-header__logo-img"
             priority
-            style={{ width: "156px", height: "auto", maxWidth: "156px" }}
           />
         </a>
 

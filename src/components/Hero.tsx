@@ -27,9 +27,9 @@ export default function Hero() {
             id="hero-cta-mvp"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Try the Achal AI MVP prototype (opens in a new tab)"
+            aria-label="Try Achal AI (opens in a new tab)"
           >
-            Try the MVP
+            Try Achal AI
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M5 2h7v7M12 2 6 8" />
               <path d="M10 8v4H2V4h4" />
