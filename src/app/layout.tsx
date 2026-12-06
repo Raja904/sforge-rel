@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import mark from "../../public/logo-brand.png";
+import appleMark from "../../public/logo-64.png";
 import "./globals.css";
 import { SITE_CONFIG } from "@/config/site";
 
@@ -27,10 +29,10 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/logo-32.png", sizes: "32x32", type: "image/png" },
-      { url: "/logo-brand.png", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
+      { url: mark.src, type: "image/png" },
     ],
-    apple: "/logo-brand.png",
+    apple: [{ url: appleMark.src, sizes: "64x64", type: "image/png" }],
   },
 };
 

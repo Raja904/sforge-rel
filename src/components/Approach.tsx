@@ -2,20 +2,20 @@ const steps = [
   {
     id: "gather-evidence",
     number: "01",
-    title: "We gather the evidence",
-    body: "Achal AI pulls in traces, logs, tool results, and expected outcomes — everything relevant to the failure — so engineers don't have to hunt across systems manually.",
+    title: "Gather the evidence",
+    body: "Bring together relevant execution traces, logs, tool calls, API responses, and expected outcomes to understand the run in context.",
   },
   {
     id: "investigate-failure",
     number: "02",
-    title: "We diagnose the root cause",
-    body: "We identify which step failed, why it failed, and what the supporting evidence says — giving engineers a clear, reasoned answer instead of a list of raw logs to interpret.",
+    title: "Investigate the failure",
+    body: "Identify which step failed, examine the available evidence, and assess the probable root cause—with the supporting details visible to your team.",
   },
   {
     id: "make-fix-reusable",
     number: "03",
-    title: "We turn the fix into a test",
-    body: "Once a failure is confirmed, we help convert it into a regression test — so the same issue can't silently ship again in a future release.",
+    title: "Turn failures into regression tests",
+    body: "Help convert confirmed failures into reproducible tests, giving teams a way to catch similar issues in future changes.",
   },
 ];
 
@@ -28,22 +28,18 @@ export default function Approach() {
           From failure signal to root cause — in one workflow.
         </h2>
         <p className="section-intro">
-          Achal AI handles the investigation so your engineers can focus on the fix.
-          Here&rsquo;s how we go from a production failure to a resolved, tested outcome.
+          We are building toward a workflow that helps teams move from scattered run data to a
+          clearer investigation and reusable tests. The current product is an early prototype.
         </p>
 
-        {/* Step-flow diagram */}
         <div className="approach-diagram" aria-hidden="true">
           <ApproachDiagram />
         </div>
 
-        {/* Step cards */}
         <div className="approach-steps" role="list">
           {steps.map((step) => (
             <div key={step.id} id={step.id} className="approach-step" role="listitem">
-              <div className="approach-step__number" aria-hidden="true">
-                {step.number}
-              </div>
+              <div className="approach-step__number" aria-hidden="true">{step.number}</div>
               <h3 className="approach-step__title">{step.title}</h3>
               <p className="approach-step__body">{step.body}</p>
             </div>
@@ -59,7 +55,7 @@ function ApproachDiagram() {
     { x: 70, y: 35, label: "Traces" },
     { x: 210, y: 35, label: "Execution Logs" },
     { x: 370, y: 35, label: "Tool Calls" },
-    { x: 530, y: 35, label: "Expected Outputs" },
+    { x: 530, y: 35, label: "API Responses" },
   ];
   const midX = 300;
   const midY = 100;
@@ -71,99 +67,25 @@ function ApproachDiagram() {
       xmlns="http://www.w3.org/2000/svg"
       style={{ width: "100%", height: "auto", display: "block" }}
     >
-      {/* Source nodes */}
-      {nodes.map((n) => (
-        <g key={n.label}>
-          <rect
-            x={n.x - 52}
-            y={n.y - 14}
-            width={104}
-            height={28}
-            rx={6}
-            fill="#ffffff"
-            stroke="#dce6f2"
-            strokeWidth={1.25}
-          />
-          <text
-            x={n.x}
-            y={n.y + 4}
-            textAnchor="middle"
-            fill="#071426"
-            fontSize={11}
-            fontWeight={600}
-            fontFamily="system-ui, -apple-system, sans-serif"
-          >
-            {n.label}
+      {nodes.map((node) => (
+        <g key={node.label}>
+          <rect x={node.x - 52} y={node.y - 14} width={104} height={28} rx={6} fill="#ffffff" stroke="#dce6f2" strokeWidth={1.25} />
+          <text x={node.x} y={node.y + 4} textAnchor="middle" fill="#071426" fontSize={11} fontWeight={600} fontFamily="system-ui, -apple-system, sans-serif">
+            {node.label}
           </text>
-          <line
-            x1={n.x}
-            y1={n.y + 14}
-            x2={midX}
-            y2={midY - 14}
-            stroke="#4388f5"
-            strokeOpacity={0.35}
-            strokeWidth={1.25}
-            strokeDasharray="3 3"
-          />
+          <line x1={node.x} y1={node.y + 14} x2={midX} y2={midY - 14} stroke="#4388f5" strokeOpacity={0.35} strokeWidth={1.25} strokeDasharray="3 3" />
         </g>
       ))}
 
-      {/* Center diagnosis node */}
-      <rect
-        x={midX - 95}
-        y={midY - 14}
-        width={190}
-        height={30}
-        rx={6}
-        fill="#071426"
-        stroke="#4388f5"
-        strokeWidth={1.5}
-      />
-      <text
-        x={midX}
-        y={midY + 5}
-        textAnchor="middle"
-        fill="#ffffff"
-        fontSize={12}
-        fontWeight={700}
-        fontFamily="system-ui, -apple-system, sans-serif"
-      >
-        Root cause diagnosis
+      <rect x={midX - 95} y={midY - 14} width={190} height={30} rx={6} fill="#071426" stroke="#4388f5" strokeWidth={1.5} />
+      <text x={midX} y={midY + 5} textAnchor="middle" fill="#ffffff" fontSize={12} fontWeight={700} fontFamily="system-ui, -apple-system, sans-serif">
+        Failure investigation
       </text>
-
-      {/* Downward connector */}
-      <line
-        x1={midX}
-        y1={midY + 16}
-        x2={midX}
-        y2={138}
-        stroke="#4388f5"
-        strokeOpacity={0.6}
-        strokeWidth={1.5}
-      />
+      <line x1={midX} y1={midY + 16} x2={midX} y2={138} stroke="#4388f5" strokeOpacity={0.6} strokeWidth={1.5} />
       <polygon points={`${midX - 4},138 ${midX + 4},138 ${midX},144`} fill="#4388f5" />
-
-      {/* Regression test node */}
-      <rect
-        x={midX - 80}
-        y={145}
-        width={160}
-        height={24}
-        rx={6}
-        fill="#ffffff"
-        stroke="#4388f5"
-        strokeWidth={1.25}
-      />
-      <text
-        x={midX}
-        y={161}
-        textAnchor="middle"
-        fill="#071426"
-        fontSize={11}
-        fontWeight={600}
-        fontFamily="system-ui, -apple-system, sans-serif"
-      >
-        Automated regression test
+      <rect x={midX - 80} y={145} width={160} height={24} rx={6} fill="#ffffff" stroke="#4388f5" strokeWidth={1.25} />
+      <text x={midX} y={161} textAnchor="middle" fill="#071426" fontSize={11} fontWeight={600} fontFamily="system-ui, -apple-system, sans-serif">
+        Reproducible test
       </text>
     </svg>
   );

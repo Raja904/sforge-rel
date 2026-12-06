@@ -10,8 +10,8 @@ const problems = [
         <path d="M12 12v3" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
       </svg>
     ),
-    title: "Evidence is everywhere — and connected nowhere",
-    body: "Failures leave signals across traces, logs, tool calls, API responses, and conversation history. We pull it all into one place so engineers aren't hunting across five dashboards.",
+    title: "Evidence is everywhere — and connected nowhere.",
+    body: "A single failure can leave clues across execution traces, logs, tool calls, API responses, and conversation history. Finding the relevant sequence often means switching between systems by hand.",
   },
   {
     id: "expensive-investigations",
@@ -21,8 +21,8 @@ const problems = [
         <polyline points="12 7 12 12 15.5 14" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     ),
-    title: "Investigations eat engineering hours",
-    body: "Root-causing a single agent failure can take hours of manual log-reading and additional LLM calls. We cut that down by surfacing the most relevant evidence and a reasoned diagnosis directly.",
+    title: "Investigations eat engineering hours.",
+    body: "Reconstructing a multi-step agent run takes careful comparison of inputs, tool behaviour, and outputs. Engineers need evidence they can inspect—not another opaque answer to verify.",
   },
   {
     id: "recurring-failures",
@@ -34,8 +34,8 @@ const problems = [
         <polyline points="5.5 20.5 5.5 16.5 9.5 16.5" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     ),
-    title: "The same failure comes back",
-    body: "Incidents that aren't captured as tests come back — often in a slightly different form. We help teams turn confirmed failures into regression tests before the next deploy ships.",
+    title: "The same failure comes back.",
+    body: "If a confirmed incident is not captured in a repeatable test, similar behaviour can slip through later changes. Teams need a practical path from debugging evidence to regression coverage.",
   },
 ];
 
@@ -45,19 +45,20 @@ export default function Problem() {
       <div className="container-lg">
         <p className="section-eyebrow">The problem we solve</p>
         <h2 className="section-heading" id="problem-heading">
-          AI agent failures are hard to diagnose. We make them not be.
+          AI agent failures are hard to diagnose. We want to make them easier to understand.
         </h2>
         <p className="section-intro">
-          When autonomous agents fail in production, finding the real cause requires sifting through
-          sprawling logs and non-deterministic behavior. We bring clarity to the chaos.
+          When agents fail across multiple steps and services, teams have to piece together what
+          happened from incomplete, scattered evidence. We are exploring ways to make that
+          investigation more structured and reproducible.
         </p>
 
         <div className="problem-cards" role="list">
-          {problems.map((p) => (
-            <div key={p.id} id={p.id} className="problem-card" role="listitem">
-              <div className="problem-card__icon-wrap">{p.icon}</div>
-              <h3 className="problem-card__title">{p.title}</h3>
-              <p className="problem-card__body">{p.body}</p>
+          {problems.map((problem) => (
+            <div key={problem.id} id={problem.id} className="problem-card" role="listitem">
+              <div className="problem-card__icon-wrap">{problem.icon}</div>
+              <h3 className="problem-card__title">{problem.title}</h3>
+              <p className="problem-card__body">{problem.body}</p>
             </div>
           ))}
         </div>

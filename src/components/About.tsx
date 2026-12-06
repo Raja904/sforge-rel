@@ -4,54 +4,57 @@ export default function About() {
       <div className="container-lg">
         <p className="section-eyebrow">About Achal AI</p>
         <h2 className="section-heading" id="about-heading">
-          Engineering reliable AI agents for teams operating in production.
+          Building more reliable AI agents for production.
         </h2>
         <div className="about-content">
           <p className="about-lead">
-            Achal AI focuses on one critical problem: making production AI agent failures
-            faster to diagnose and impossible to repeat silently.
+            As AI agents take on increasingly complex workflows, debugging their failures becomes
+            an engineering challenge.
           </p>
           <p className="about-text">
-            As autonomous agents handle more customer-facing workflows, unexpected tool behaviors,
-            retrieval drift, and multi-step reasoning breakdowns create severe operational overhead.
-            We work directly with engineering teams to turn chaotic debugging sessions into
-            structured, reproducible root cause intelligence.
+            Unexpected tool behaviour, API errors, retrieval issues, and multi-step execution
+            failures can make problems difficult to reproduce and diagnose. Achal AI is exploring
+            ways to turn scattered execution evidence into structured investigations and
+            reproducible regression tests.
           </p>
 
           <div className="about-highlights" role="list">
             <div className="about-highlight" role="listitem">
               <div className="about-highlight__icon" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                  <polyline points="4 11 8 15 16 6" />
+                  <path d="M3 4h14M3 10h9M3 16h6" />
+                  <circle cx="16" cy="14" r="3" />
                 </svg>
               </div>
               <h3 className="about-highlight__title">Root Cause Over Raw Logs</h3>
               <p className="about-highlight__body">
-                We surface the exact tool call or context failure, eliminating hours of manual log inspection.
+                We are exploring how to connect relevant run evidence and help teams assess probable causes—not just browse more logs.
               </p>
             </div>
 
             <div className="about-highlight" role="listitem">
               <div className="about-highlight__icon" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                  <polyline points="4 11 8 15 16 6" />
+                  <polyline points="3 10 7 14 17 4" />
+                  <path d="M13 4h4v4" />
                 </svg>
               </div>
-              <h3 className="about-highlight__title">Deterministic Evidence</h3>
+              <h3 className="about-highlight__title">Evidence-Driven Debugging</h3>
               <p className="about-highlight__body">
-                Traces, tool parameters, and schema responses are correlated into a single coherent timeline.
+                Keep traces, tool calls, API responses, and expected outcomes in view while investigating an agent run.
               </p>
             </div>
 
             <div className="about-highlight" role="listitem">
               <div className="about-highlight__icon" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                  <polyline points="4 11 8 15 16 6" />
+                  <path d="M4 5h12v11H4z" />
+                  <path d="M7 2v6M13 2v6M7 12h6" />
                 </svg>
               </div>
-              <h3 className="about-highlight__title">Continuous Protection</h3>
+              <h3 className="about-highlight__title">Regression Testing</h3>
               <p className="about-highlight__body">
-                Every resolved incident is converted into an automated regression test before future releases ship.
+                Work toward turning confirmed failures into reproducible tests teams can run against future changes.
               </p>
             </div>
           </div>

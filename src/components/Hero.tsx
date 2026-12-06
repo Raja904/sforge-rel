@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="container-lg">
         <div className="hero__eyebrow">
           <span className="hero__eyebrow-dot" aria-hidden="true" />
-          AI Agent Reliability · Built for Production
+          AI agent reliability · Built for production
         </div>
 
         <h1 className="hero__headline" id="hero-headline">
@@ -16,36 +16,29 @@ export default function Hero() {
 
         <p className="hero__subtext">
           Production AI agents fail across complex chains of LLMs, tools, APIs, and retrieval
-          systems. {SITE_CONFIG.name} connects the evidence — traces, logs, and tool call
-          outputs — so your team gets a clear diagnosis, not a debugging marathon.
+          systems. Achal AI is building a way to connect the evidence behind these failures —
+          helping engineering teams investigate issues and identify probable root causes faster.
         </p>
 
         <div className="hero__actions">
           <a
-            href={`mailto:${SITE_CONFIG.contactEmail}`}
+            href={SITE_CONFIG.mvpUrl}
             className="btn-primary"
-            id="hero-cta-talk"
+            id="hero-cta-mvp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Try the Achal AI MVP prototype (opens in a new tab)"
           >
-            Talk to us
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 14 14"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M2 7h10M8 3l4 4-4 4" />
+            Try the MVP
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M5 2h7v7M12 2 6 8" />
+              <path d="M10 8v4H2V4h4" />
             </svg>
           </a>
-          <a
-            href="#approach"
-            className="btn-ghost"
-            id="hero-cta-approach"
-          >
+          <a href={`mailto:${SITE_CONFIG.contactEmail}`} className="btn-ghost" id="hero-cta-talk">
+            Talk to us
+          </a>
+          <a href="#approach" className="btn-ghost" id="hero-cta-approach">
             See how it works
           </a>
         </div>
