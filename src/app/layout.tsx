@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import mark from "../../public/logo-brand.png";
-import appleMark from "../../public/logo-64.png";
+import faviconMark from "../../light text favicon without bg.png";
 import "./globals.css";
 import { SITE_CONFIG } from "@/config/site";
 
@@ -28,11 +27,8 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
   },
   icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: mark.src, type: "image/png" },
-    ],
-    apple: [{ url: appleMark.src, sizes: "64x64", type: "image/png" }],
+    icon: [{ url: faviconMark.src, type: "image/png" }],
+    apple: [{ url: faviconMark.src, type: "image/png" }],
   },
 };
 
