@@ -1,5 +1,5 @@
 import Image from "next/image";
-import lightLogo from "../../light text logo without background.png";
+import whiteWordmark from "../../achal logo white text.png";
 import { SITE_CONFIG } from "@/config/site";
 
 const CURRENT_YEAR = 2026;
@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="site-footer__brand-col">
           <a href="#top" className="site-footer__logo-link" aria-label={`${SITE_CONFIG.name} — top`}>
             <Image
-              src={lightLogo}
+              src={whiteWordmark}
               alt={`${SITE_CONFIG.name} logo`}
               className="site-footer__logo-img"
               style={{ width: "148px", height: "auto", maxWidth: "148px" }}
