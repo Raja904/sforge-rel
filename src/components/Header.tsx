@@ -1,8 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
-import lightLogo from "../../light text logo without background.png";
 import { SITE_CONFIG } from "@/config/site";
 
 export default function Header() {
@@ -12,12 +10,14 @@ export default function Header() {
     <header className="site-header" role="banner">
       <div className="container-lg site-header__inner">
         <a href="#top" className="site-header__logo" aria-label={`${SITE_CONFIG.name} — home`}>
-          <Image
-            src={lightLogo}
-            alt={`${SITE_CONFIG.name} logo`}
+          <img
+            src="/logo-brand.png"
+            alt=""
+            width={28}
+            height={28}
             className="site-header__logo-img"
-            priority
           />
+          <span>{SITE_CONFIG.name}</span>
         </a>
 
         <nav
