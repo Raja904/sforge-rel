@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import faviconMark from "../../light text favicon without bg.png";
+import darkBgFavicon from "../../light text favicon without bg.png";
+import lightBgFavicon from "../../dark text favicon without bg.png";
 import "./globals.css";
 import { SITE_CONFIG } from "@/config/site";
 
@@ -27,8 +28,10 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
   },
   icons: {
-    icon: [{ url: faviconMark.src, type: "image/png" }],
-    apple: [{ url: faviconMark.src, type: "image/png" }],
+    icon: [
+      { url: lightBgFavicon.src, type: "image/png", media: "(prefers-color-scheme: light)" },
+      { url: darkBgFavicon.src, type: "image/png", media: "(prefers-color-scheme: dark)" },
+    ],
   },
 };
 
