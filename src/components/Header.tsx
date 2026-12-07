@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import whiteWordmark from "../../achal logo white text.png";
+import lightWordmark from "../../light text logo without background.png";
 import { SITE_CONFIG } from "@/config/site";
 
 export default function Header() {
@@ -13,7 +13,7 @@ export default function Header() {
       <div className="container-lg site-header__inner">
         <a href="#top" className="site-header__logo" aria-label={`${SITE_CONFIG.name} — home`}>
           <Image
-            src={whiteWordmark}
+            src={lightWordmark}
             alt={`${SITE_CONFIG.name} logo`}
             className="site-header__logo-img"
             style={{ width: "148px", height: "auto", maxWidth: "min(150px, 42vw)" }}

@@ -145,13 +145,14 @@ section { padding: 5rem 0; scroll-margin-top: 4.5rem; }
 .site-footer__logo-link { display: inline-flex; align-items: center; gap: .625rem; color: #fff; text-decoration: none; }
 .site-footer__logo-link:hover { opacity: .9; }
 .site-footer__logo-link:focus-visible { outline: 2px solid var(--color-blue-primary); outline-offset: 3px; border-radius: 4px; }
-.site-footer__logo-img { display: block; width: 28px; height: 28px; object-fit: contain; flex-shrink: 0; }
+.site-footer__logo-img { display: block; width: 148px; max-width: 148px; height: auto; object-fit: contain; flex-shrink: 0; }
 .site-footer__brand-name { color: #fff; font-size: 1rem; font-weight: 700; }
 .site-footer__tagline { margin: 0; color: rgba(255,255,255,.55); font-size: .8125rem; }
 .site-footer__nav-col { display: flex; flex-direction: column; gap: .75rem; }
 @media (min-width: 640px) { .site-footer__nav-col { align-items: flex-end; } }
 .site-footer__links { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-.site-footer__links a { color: rgba(255,255,255,.7); text-decoration: none; font-size: .875rem; transition: color .2s ease; }
+.site-footer__links a { display: inline-flex; align-items: center; gap: .375rem; color: rgba(255,255,255,.7); text-decoration: none; font-size: .875rem; line-height: 1.25; transition: color .2s ease; }
+.site-footer__links a svg { flex-shrink: 0; }
 .site-footer__links a:hover, .site-footer__links a:focus-visible { color: #fff; }
 .site-footer__links a:focus-visible { outline: 2px solid var(--color-blue-primary); outline-offset: 2px; border-radius: 4px; }
 .site-footer__copy { margin: 0; color: rgba(255,255,255,.45); font-size: .75rem; }
